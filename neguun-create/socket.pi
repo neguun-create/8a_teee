@@ -1,0 +1,13 @@
+print("egshilen kinouzeh uu?")
+#vvvvvvvvvvvvvvv#
+is_weekend = True
+#^^^^^^^^^^^^^^^#
+#transferting time to true or false.
+time = int(input("odoo heden tsag ve? "))
+if time > 15:
+  time = True
+else:
+  time = False
+#checking
+if time or is_weekend:
+  print("kino uzey!")
